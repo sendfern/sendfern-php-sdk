@@ -1,2 +1,3 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Left out of the zip Composer downloads: users get src/, composer.json, README, LICENSE.
+/tests export-ignore
+/.gitattributes export-ignore
