@@ -5,6 +5,11 @@
     "license": "MIT",
     "keywords": ["email", "transactional email", "newsletter", "sendfern", "amazon ses", "api"],
     "homepage": "https://sendfern.com/docs/sdks/php",
+    "support": {
+        "docs": "https://sendfern.com/docs/sdks/php",
+        "issues": "https://github.com/sendfern/sendfern-php-sdk/issues",
+        "source": "https://github.com/sendfern/sendfern-php-sdk"
+    },
     "require": {
         "php": ">=8.1",
         "ext-curl": "*",
